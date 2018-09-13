@@ -1,18 +1,18 @@
 # QC US Module
 
-## Abstract
+## Summary
 The QC module for Ultra Sound analyses the pattern of reverberations in air. Analysis is done in two parts: a sensitivity analysis and a uniformity analysis. The results of the QC are strongly dependent on the probe and the acquisition protocol used.
 
 ## Status
 Validating
 
 ## Dependencies
-### system
+### Packages (apt/yum)
 
 * tesseract-ocr
 * tesseract-ocr-eng
 
-### pip
+### Packages (pip)
 
 * pyocr
 
