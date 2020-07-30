@@ -1,10 +1,12 @@
 # QC US Module
+**This module is deprecated. Please migrate to US_AirReverberations2 when it is released.**
 
 ## Summary
 The QC module for Ultra Sound analyses the pattern of reverberations in air. Analysis is done in two parts: a sensitivity analysis and a uniformity analysis. The results of the QC are strongly dependent on the probe and the acquisition protocol used.
 
 ## Status
-Validating
+This module is deprecated. Please migrate to US_AirReverberations2 when it is released.
+
 
 ## Dependencies
 ### Packages (apt/yum)
